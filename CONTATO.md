@@ -13,14 +13,15 @@
 | **Botão Enviar**          | `<button type="submit">Enviar</button>`                                                  | `button { display: block; width: 100%; padding: 10px; background-color: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; box-shadow: 5px 8px 12px rgba(0, 72, 186, 0.3); } button:hover { background-color: #0056b3; box-shadow: 5px 8px 12px rgba(0, 72, 186, 0.3); }` | -                                                                                                          |
 | **Formulário**            | `<form action="https://formspree.io/f/mrbbkkpz" method="POST"> ... </form>`              | -                                                                                                                                  | `document.addEventListener('DOMContentLoaded', function() { const form = document.getElementById('contact-form'); form.addEventListener('submit', function(event) { const nome = document.getElementById('nome'); const email = document.getElementById('email'); const mensagem = document.getElementById('mensagem'); if (nome.value.trim() === '' || email.value.trim() === '' || mensagem.value.trim() === '') { event.preventDefault(); alert('Por favor, preencha todos os campos.'); } }); });` |
 
- 
+ ## required(html)
+    atributo required em um campo de formulário HTML indica que aquele campo é obrigatório
 **## Estrutura do Ouvinte de Evento no Código JavaScript**
 
 1. **Adiciona um ouvinte de evento `DOMContentLoaded` ao documento**:
     ```javascript
-    document.addEventListener('DOMContentLoaded', function() {
+   document.addEventListener('DOMContentLoaded', function() {
     ```
-    - Adiciona um ouvinte que executa a função quando o documento HTML é completamente carregado.
+   - Adiciona um ouvinte que executa a função quando o documento HTML é completamente carregado.
 
 2. **Seleciona o formulário pelo ID `contact-form`**:
     ```javascript
